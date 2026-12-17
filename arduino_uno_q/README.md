@@ -1,0 +1,49 @@
+# Arduino Uno Q
+
+Arduino Uno Q combines on the same board a Qualcomm Dragonwing™ QRB2210 MPU, a STM32U5 MCU and a Wifi/BLE module. Qualcomm Dragonwing™ QRB2210 MPU had 2 or 4 GB RAM and 32 GB eMMC.
+
+https://docs.arduino.cc/hardware/uno-q/
+
+## Getting started
+
+Install Arduino App Lab https://docs.arduino.cc/software/app-lab/
+
+> For software update, you should activate time synchronization for avoiding certification expiration
+
+```bash
+timedatectl status
+sudo systemctl enable --now systemd-timesyncd
+sudo timedatectl  set-timezone Europe/Paris
+timedatectl show-timesync
+sudo systemctl restart systemd-timesyncd
+```
+
+## Inspiration(s)
+
+Arduino Uno Q programs are composed of two programs :
+* a Python script running on the MPU
+* a C/C++ sketch running on the MCU
+
+The script and the sketch can echange data thru a RPC framework called [Router bridge](https://docs.arduino.cc/tutorials/uno-q/routerbridge-multilanguage/).
+
+### Blink LED
+
+
+### Matrix drawing
+
+
+### GPIO controlling
+
+
+### Accelerometer
+
+
+### Detect objects using YOLO
+
+![](yolo_traffic_jam.jpg)
+
+### Detect objects using YOLO with your smartphone
+
+
+### Edge Impulse
+

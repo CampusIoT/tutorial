@@ -44,6 +44,13 @@ The script and the sketch can echange data thru a RPC framework called [Router b
 
 ### Detect objects using YOLO with your smartphone
 
+### Mascot Jump Game
 
 ### Edge Impulse
+
+Train your own model and run it on your Uno Q device
+
+
+
+
 

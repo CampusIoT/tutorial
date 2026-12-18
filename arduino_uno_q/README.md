@@ -2,7 +2,13 @@
 
 Arduino Uno Q combines on the same board a Qualcomm Dragonwing™ QRB2210 MPU, a STM32U5 MCU and a Wifi/BLE module. Qualcomm Dragonwing™ QRB2210 MPU had 2 or 4 GB RAM and 16 GB or 32 GB eMMC.
 
-https://docs.arduino.cc/hardware/uno-q/
+* https://docs.arduino.cc/hardware/uno-q/
+* https://docs.arduino.cc/tutorials/uno-q/user-manual/
+
+## Pinout
+
+![](https://docs.arduino.cc/static/c4c115ced208022ab43299bda7ea661e/eb6b8/Simple-pinout-ABX00162.png)
+
 
 ## Getting started
 
@@ -44,7 +50,7 @@ https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_
 
 ### Detect objects using YOLO
 
-![](yolo_traffic_jam.jpg)
+![](images/yolo_traffic_jam.jpg)
 
 ### Detect objects using YOLO with your smartphone
 
@@ -54,20 +60,23 @@ https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_
 
 Train your own model and run it on your Uno Q device
 
-
 ### Video Face Detector
 
 https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_unoq/video-face-detection
 
 ### Local Chabot (Edge AI Assistant)
 
+https://docs.arduino.cc/tutorials/uno-q/llama-cpp/
+
 https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_unoq/edge-ai-assistant
 
-Qwen : `mmap` a GGUF (GPT-Generated Unified Format) file
+Qwen3.5-0.8B : `mmap` a GGUF (GPT-Generated Unified Format) file
 
 
-https://github.com/arduino/arduino-app-lab
-https://github.com/arduino/app-bricks-py
+## References
+
+* https://github.com/arduino/arduino-app-lab
+* https://github.com/arduino/app-bricks-py
 
 
 ![](https://raw.githubusercontent.com/arduino/arduino-app-lab/refs/heads/main/docs/app-lab-screenshot.png)

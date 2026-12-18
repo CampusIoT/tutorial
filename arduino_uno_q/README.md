@@ -1,6 +1,6 @@
 # Arduino Uno Q
 
-Arduino Uno Q combines on the same board a Qualcomm Dragonwing™ QRB2210 MPU, a STM32U5 MCU and a Wifi/BLE module. Qualcomm Dragonwing™ QRB2210 MPU had 2 or 4 GB RAM and 32 GB eMMC.
+Arduino Uno Q combines on the same board a Qualcomm Dragonwing™ QRB2210 MPU, a STM32U5 MCU and a Wifi/BLE module. Qualcomm Dragonwing™ QRB2210 MPU had 2 or 4 GB RAM and 16 GB or 32 GB eMMC.
 
 https://docs.arduino.cc/hardware/uno-q/
 
@@ -26,6 +26,9 @@ Arduino Uno Q programs are composed of two programs :
 
 The script and the sketch can echange data thru a RPC framework called [Router bridge](https://docs.arduino.cc/tutorials/uno-q/routerbridge-multilanguage/).
 
+
+> The repo from examples is [here](https://github.com/arduino/app-bricks-examples/tree/main/inspirational/)
+
 ### Blink LED
 
 
@@ -34,6 +37,7 @@ The script and the sketch can echange data thru a RPC framework called [Router b
 
 ### GPIO controlling
 
+https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_unoq/unoq-pin-toggle
 
 ### Accelerometer
 
@@ -51,6 +55,19 @@ The script and the sketch can echange data thru a RPC framework called [Router b
 Train your own model and run it on your Uno Q device
 
 
+### Video Face Detector
+
+https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_unoq/video-face-detection
+
+### Local Chabot (Edge AI Assistant)
+
+https://github.com/arduino/app-bricks-examples/tree/main/inspirational/platform_unoq/edge-ai-assistant
+
+Qwen : `mmap` a GGUF (GPT-Generated Unified Format) file
 
 
+https://github.com/arduino/arduino-app-lab
+https://github.com/arduino/app-bricks-py
 
+
+![](https://raw.githubusercontent.com/arduino/arduino-app-lab/refs/heads/main/docs/app-lab-screenshot.png)
